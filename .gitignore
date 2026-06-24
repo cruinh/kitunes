@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+
+# Reference code
+reference/
+
+# TypeScript build output
+dist/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+data/
+*.db
+*.sqlite
+
+# Certificates
+certs/
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+
+# Generated build artifact — written by scripts/gen-version.js at build time
+buildInfo.json
+
+# React Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor
+.vscode/
+.idea/
+apps/kitunes-electron/out/
+apps/chd-converter/out/
+apps/7z-queue/out/

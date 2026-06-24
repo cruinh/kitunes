@@ -1,0 +1,35 @@
+{
+  "name": "media-server",
+  "version": "1.0.0",
+  "description": "Hono-based media server for kitunes — streams local audio/video over a local network",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --env-file .env dist/index.js",
+    "start:https": "HTTPS=true node --env-file .env dist/index.js",
+    "dev": "node --env-file .env --import tsx --watch src/index.ts",
+    "audit": "npm audit",
+    "gen-certs": "mkdir -p certs && openssl req -x509 -newkey rsa:2048 -keyout certs/server.key -out certs/server.crt -days 365 -nodes -subj '/CN=localhost'",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/busboy": "^1.5.4",
+    "@types/node": "^25.5.0",
+    "tsx": "^4.19.3",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.6"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.12",
+    "better-sqlite3": "^12.8.0",
+    "busboy": "^1.6.0",
+    "dotenv": "^17.3.1",
+    "hono": "^4.12.9",
+    "music-metadata": "^11.12.3"
+  }
+}

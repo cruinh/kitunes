@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light theme (default) */
+:root {
+  --font-scale: 1;
+
+  --color-background:           #f2f2f7;
+  --color-background-secondary: #e5e5ea;
+  --color-background-elevated:  #ffffff;
+  --color-background-sheet:     #ffffff;
+  --color-text:                 #000000;
+  --color-text-secondary:       #555555;
+  --color-text-dim:             #999999;
+  --color-border:               #d1d1d6;
+  --color-icon:                 #000000;
+  --color-icon-secondary:       #555555;
+  --color-icon-disabled:        #c7c7cc;
+  --color-pill-background:      #e5e5ea;
+  --color-pill-border:          #c7c7cc;
+  --color-active-row:           #d1f0d1;
+  --color-seek-fill:            #000000;
+  --color-seek-buffer:          #a0a0a8;
+  --color-seek-track:           #d1d1d6;
+  --color-input-background:     #e5e5ea;
+}
+
+/* Dark theme */
+:root.dark {
+  --color-background:           #000000;
+  --color-background-secondary: #1c1c1e;
+  --color-background-elevated:  #2a2a2a;
+  --color-background-sheet:     #333333;
+  --color-text:                 #ffffff;
+  --color-text-secondary:       #aaaaaa;
+  --color-text-dim:             #888888;
+  --color-border:               #2a2a2a;
+  --color-icon:                 #ffffff;
+  --color-icon-secondary:       #888888;
+  --color-icon-disabled:        #444444;
+  --color-pill-background:      #2a2a2a;
+  --color-pill-border:          #555555;
+  --color-active-row:           #1a3a1a;
+  --color-seek-fill:            #ffffff;
+  --color-seek-buffer:          #888888;
+  --color-seek-track:           #444444;
+  --color-input-background:     #1c1c1e;
+}
